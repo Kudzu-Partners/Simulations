@@ -43,7 +43,7 @@ cases/     case studies, {externalid}.md (original) + {externalid}.{lang}.md (tr
 supabase/  backend for the opt-in score comparison: one migration, one seed
 ```
 
-This catalog is seeded progressively as simulations pass our quality-review lifecycle; the full Express library holds 1,600+ simulations across business, finance, education, sustainability, hospitality, and tourism. Watch or star the repo to follow new drops.
+This catalog is seeded progressively as simulations pass our quality-review lifecycle; the full Express library holds 2,000+ simulations across business, finance, education, sustainability, hospitality, and tourism. Watch or star the repo to follow new drops.
 
 ## The format, in short
 
