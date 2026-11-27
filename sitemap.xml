@@ -3,21 +3,21 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://open.eurekasimulations.com/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/?lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?lang=en</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?lang=es</loc>
-    <lastmod>2026-11-21</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html"/>
@@ -1227,6 +1227,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=118&amp;lang=en"/>
   </url>
   <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=122&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=122&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=122&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=122&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=122&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=122&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=122&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=122&amp;lang=en"/>
+  </url>
+  <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=127&amp;lang=en</loc>
     <lastmod>2026-11-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=127&amp;lang=en"/>
@@ -2151,6 +2163,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=250&amp;lang=en"/>
   </url>
   <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=252&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=252&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=252&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=252&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=252&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=252&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=252&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=252&amp;lang=en"/>
+  </url>
+  <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=255&amp;lang=en</loc>
     <lastmod>2026-11-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=255&amp;lang=en"/>
@@ -2725,6 +2749,30 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=327&amp;lang=en"/>
   </url>
   <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=328&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=328&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=328&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=328&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=328&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=328&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=328&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=328&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=330&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=330&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=330&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=330&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=330&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=330&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=330&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=330&amp;lang=en"/>
+  </url>
+  <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=331&amp;lang=en</loc>
     <lastmod>2026-11-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=331&amp;lang=en"/>
@@ -2737,6 +2785,42 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=331&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=331&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=331&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=332&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=332&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=332&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=332&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=332&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=332&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=332&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=332&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=335&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=335&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=335&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=335&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=335&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=335&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=335&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=335&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=336&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=336&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=336&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=336&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=336&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=336&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=336&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=336&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=340&amp;lang=en</loc>
@@ -2779,6 +2863,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=345&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=345&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=345&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=363&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=363&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=363&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=363&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=363&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=363&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=363&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=363&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=370&amp;lang=en</loc>
@@ -2863,6 +2959,30 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=384&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=384&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=384&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=390&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=390&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=390&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=390&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=390&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=390&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=390&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=390&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=391&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=391&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=391&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=391&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=391&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=391&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=391&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=391&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=399&amp;lang=en</loc>
@@ -3059,6 +3179,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=445&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=445&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=445&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=446&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=446&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=446&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=446&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=446&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=446&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=446&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=446&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=448&amp;lang=en</loc>
@@ -3551,6 +3683,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=577&amp;lang=en"/>
   </url>
   <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=585&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=585&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=585&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=585&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=585&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=585&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=585&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=585&amp;lang=en"/>
+  </url>
+  <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=599&amp;lang=en</loc>
     <lastmod>2026-11-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=599&amp;lang=en"/>
@@ -3859,6 +4003,42 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=777&amp;lang=en"/>
   </url>
   <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=783&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=783&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=783&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=783&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=783&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=783&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=783&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=783&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=784&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=784&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=784&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=784&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=784&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=784&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=784&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=784&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=787&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=787&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=787&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=787&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=787&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=787&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=787&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=787&amp;lang=en"/>
+  </url>
+  <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=791&amp;lang=en</loc>
     <lastmod>2026-11-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=791&amp;lang=en"/>
@@ -4070,72 +4250,84 @@
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=991&amp;lang=en</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=991&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=991&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=991&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=991&amp;lang=es</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=991&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=991&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=991&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=992&amp;lang=en</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=992&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=992&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=992&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=992&amp;lang=es</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=992&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=992&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=992&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=993&amp;lang=en</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=993&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=993&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=993&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=993&amp;lang=es</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=993&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=993&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=993&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=995&amp;lang=en</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=995&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=995&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=995&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=995&amp;lang=es</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=995&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=995&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=995&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=996&amp;lang=en</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=996&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=996&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=996&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=996&amp;lang=es</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=996&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=996&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=996&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=997&amp;lang=en</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=997&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=997&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=997&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=997&amp;lang=es</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=997&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=997&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=997&amp;lang=en"/>
@@ -4156,84 +4348,98 @@
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=999&amp;lang=en</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=999&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=999&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=999&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=999&amp;lang=es</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=999&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=999&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=999&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1000&amp;lang=en</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1000&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1000&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1000&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1000&amp;lang=es</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1000&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1000&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1000&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1001&amp;lang=en</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1001&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1001&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1001&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1001&amp;lang=es</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1001&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1001&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1001&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1002&amp;lang=en</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1002&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1002&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1002&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1002&amp;lang=es</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1002&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1002&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1002&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1003&amp;lang=en</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1003&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1003&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1003&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1003&amp;lang=es</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1003&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1003&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1003&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1004&amp;lang=en</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1004&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1004&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1004&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1004&amp;lang=es</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1004&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1004&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1004&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1005&amp;lang=en</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1005&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1005&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1005&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1005&amp;lang=es</loc>
+    <lastmod>2026-11-26</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1005&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1005&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1005&amp;lang=en"/>
@@ -4295,6 +4501,18 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1168&amp;lang=en"/>
   </url>
   <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=1200&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1200&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1200&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1200&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=1200&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1200&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1200&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1200&amp;lang=en"/>
+  </url>
+  <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1204&amp;lang=en</loc>
     <lastmod>2026-11-16</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1204&amp;lang=en"/>
@@ -4307,6 +4525,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1204&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1204&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1204&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=1205&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1205&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1205&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1205&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=1205&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1205&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1205&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1205&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1212&amp;lang=en</loc>
@@ -4587,6 +4817,18 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1400&amp;lang=en"/>
     <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1400&amp;lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1400&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=1403&amp;lang=en</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1403&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1403&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1403&amp;lang=en"/>
+  </url>
+  <url>
+    <loc>https://open.eurekasimulations.com/player/index.html?sim=1403&amp;lang=es</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://open.eurekasimulations.com/player/index.html?sim=1403&amp;lang=en"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://open.eurekasimulations.com/player/index.html?sim=1403&amp;lang=es"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://open.eurekasimulations.com/player/index.html?sim=1403&amp;lang=en"/>
   </url>
   <url>
     <loc>https://open.eurekasimulations.com/player/index.html?sim=1404&amp;lang=en</loc>
