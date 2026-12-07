@@ -3,24 +3,32 @@
 (function () {
   var META = {
     en: {
-      title: 'Open Simulations — 500 free business simulations for teaching | Eureka Express',
-      desc: "500 openly licensed business simulations for teaching — strategy, finance, operations, negotiation, hospitality, sustainability, AI. Playable in your browser, free for personal use. And a short case study on what happens when the cost of content goes to zero.",
-      ogTitle: 'Open Simulations — 500 free business simulations for teaching',
+      title: 'Open Simulations — {n} free business simulations for teaching | Eureka Express',
+      desc: "{n} openly licensed business simulations for teaching — strategy, finance, operations, negotiation, hospitality, sustainability, AI. Playable in your browser, free for personal use. And a short case study on what happens when the cost of content goes to zero.",
+      ogTitle: 'Open Simulations — {n} free business simulations for teaching',
       ogDesc: 'Openly licensed, playable in your browser, reviewed and replay-tested. Free for personal use; licensed for the classroom. Plus: a case study on content whose marginal cost just hit zero.',
       ogLocale: 'en_US',
       statsAria: 'Catalog statistics',
       cats: { business: 'business', finance: 'finance', education: 'education', sustainability: 'sustainability', hospitality: 'hospitality', tourism: 'tourism', other: 'other' }
     },
     es: {
-      title: 'Simulaciones Abiertas — 500 simulaciones de empresa gratuitas para enseñar | Eureka Express',
-      desc: '500 simulaciones de empresa con licencia abierta para enseñar: estrategia, finanzas, operaciones, negociación, hostelería, sostenibilidad e IA. Jugables en tu navegador, gratis para uso personal. Y un breve caso sobre qué pasa cuando el coste del contenido cae a cero.',
-      ogTitle: 'Simulaciones Abiertas — 500 simulaciones de empresa gratuitas para enseñar',
+      title: 'Simulaciones Abiertas — {n} simulaciones de empresa gratuitas para enseñar | Eureka Express',
+      desc: '{n} simulaciones de empresa con licencia abierta para enseñar: estrategia, finanzas, operaciones, negociación, hostelería, sostenibilidad e IA. Jugables en tu navegador, gratis para uso personal. Y un breve caso sobre qué pasa cuando el coste del contenido cae a cero.',
+      ogTitle: 'Simulaciones Abiertas — {n} simulaciones de empresa gratuitas para enseñar',
       ogDesc: 'Licencia abierta, jugables en tu navegador, revisadas y probadas en replay. Gratis para uso personal; licenciadas para el aula. Además: un caso sobre un contenido cuyo coste marginal acaba de llegar a cero.',
       ogLocale: 'es_ES',
       statsAria: 'Estadísticas del catálogo',
       cats: { business: 'negocios', finance: 'finanzas', education: 'educación', sustainability: 'sostenibilidad', hospitality: 'hostelería', tourism: 'turismo', other: 'otros' }
     }
   };
+
+  /* The catalog size comes from the page (#stat-count: the release's figure, then the live manifest's),
+     so the head metadata never carries a stale number after a language switch. */
+  function fill(t) {
+    var c = document.getElementById('stat-count');
+    var n = c ? c.textContent.trim() : '';
+    return n ? t.replace('{n}', n) : t.replace('{n} ', '');
+  }
 
   function getLang() { return document.documentElement.getAttribute('data-lang') === 'es' ? 'es' : 'en'; }
   function set(id, attr, v) { var el = document.getElementById(id); if (el) el.setAttribute(attr, v); }
@@ -43,9 +51,9 @@
     document.documentElement.setAttribute('lang', lang);
     try { localStorage.setItem('eureka-lang', lang); } catch (e) { }
     var M = META[lang];
-    document.title = M.title;
-    set('metaDesc', 'content', M.desc);
-    set('ogTitle', 'content', M.ogTitle);
+    document.title = fill(M.title);
+    set('metaDesc', 'content', fill(M.desc));
+    set('ogTitle', 'content', fill(M.ogTitle));
     set('ogDesc', 'content', M.ogDesc);
     set('ogLocale', 'content', M.ogLocale);
     document.querySelectorAll('[data-i18n-aria]').forEach(function (el) {
@@ -74,6 +82,10 @@
     fetch('player/manifest.json').then(function (r) { return r.ok ? r.json() : null; }).then(function (m) {
       if (!m || !m.count) return;
       var c = document.getElementById('stat-count'); if (c) c.textContent = m.count;
+      var L = META[getLang()];
+      document.title = fill(L.title);
+      set('metaDesc', 'content', fill(L.desc));
+      set('ogTitle', 'content', fill(L.ogTitle));
       var cats = m.categories || {};
       var keys = Object.keys(cats);
       var sc = document.getElementById('stat-cats'); if (sc) sc.textContent = keys.length;
