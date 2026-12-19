@@ -19,6 +19,13 @@
       } catch (e) {}
       document.documentElement.lang = lang;
     })();
+    /* ?taster=1: the player inside a business school's admissions taster (archimedes
+       /taster/<slug>/). One simulation in the school's page: no way back to the catalog
+       and no "Request access for my class", which is Eureka's offer to teachers, not the
+       school's to its applicants. Set before paint so neither button ever flashes. */
+    try {
+      if (new URLSearchParams(location.search).get('taster') === '1') document.documentElement.classList.add('taster');
+    } catch (e) {}
   </script>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Eureka Express — Open Simulation Player</title>

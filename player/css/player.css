@@ -1606,6 +1606,14 @@ body.dragging #dropOverlay {
   box-shadow: inset 0 0 0 1.5px var(--text), 0 4px 14px rgba(0, 0, 0, .3)
 }
 
+/* ?taster=1 (set on <html> by index.html): inside a school's admissions taster,
+   no way back to the catalog and no class-licence offer. */
+html.taster #btnBackToCatalog,
+html.taster #btnMenu,
+html.taster #btnAccess {
+  display: none !important
+}
+
 .casemark {
   font-size: 11px;
   line-height: 1;

@@ -407,6 +407,8 @@
     window.scrollTo(0, 0);
   }
   function goToCatalog() {
+    // ?taster=1: the catalog is not part of a school's taster (its buttons are hidden by CSS)
+    if (document.documentElement.classList.contains('taster')) return;
     if (view === 'play') { try { $('frame').srcdoc = 'about:blank'; } catch (e) { } }
     if (view === 'preview') { try { $('previewLive').srcdoc = 'about:blank'; } catch (e) { } }
     $('btnPlayBar').style.display = 'none';
