@@ -116,7 +116,14 @@ separate codebase — report anything there through
 - The play frame is `sandbox="allow-scripts allow-modals"`. No `allow-same-origin`, so
   it runs at an opaque origin with no access to the player's DOM, storage, cookies, or
   same-origin `fetch`. No `allow-forms`, `allow-popups`, or `allow-top-navigation`.
-- The preview frame is `sandbox=""` — scripts never run there at all.
+- The preview frame is `sandbox="allow-scripts"`: it runs the sim so the opening numbers
+  show, and a guard script swallows every click and key before the sim sees it. The chrome
+  ignores its messages.
+- Both frames start with a Content Security Policy, ahead of anything the sim wrote: inline
+  script and style run, `data:`/`blob:` images show, and nothing else loads or connects.
+  The player page's own `frame-src 'none'` stops a sim from navigating its frame to another
+  site. `player/test/sandbox_test.js` tries every way out we know of in Chromium, Firefox
+  and WebKit.
 - The chrome checks `event.source` against the play frame's `contentWindow` before acting
   on any message. (Origin checks are useless against an opaque origin; source identity
   isn't.)
@@ -125,7 +132,11 @@ separate codebase — report anything there through
 - The USF runtime shim is injected into the frame, never executed in the host page.
 
 What it does **not** guarantee: a simulation can still burn CPU and memory inside its own
-frame, and `allow-modals` lets it raise `alert`/`confirm` dialogs. Treat any simulation
+frame, and `allow-modals` lets it raise `alert`/`confirm` dialogs. WebRTC is the known gap in
+the network rule: no browser policy covers it, so the player removes the `RTCPeerConnection`
+constructor, but a sim can get it back through a frame nested in its own. A hostile `?src=` or
+dropped sim could send out what you typed into it that way; it still can't reach the page or
+its storage, and catalog sims are checked for both patterns. Treat any simulation
 JSON from outside this repository as untrusted code that the sandbox makes safe to click.
 
 ## For contributors
@@ -144,10 +155,15 @@ if it contains:
   contract.
 - **Credential-shaped or payment-shaped UI**, or outbound links to anything other than the
   documented Eureka domains.
+- **Nested frames or script tags** — `<iframe>`, `srcdoc`, `<object>`, `<script>`, `<base>`,
+  `<meta>`.
 - **Obfuscated or minified `js`.** Review means reading it. Unreadable means rejected.
 
 Keep `player/vendor/` pinned to a real upstream release, and don't add runtime
 dependencies to the player — Chart.js is the only one, and that's deliberate.
+
+CI rejects the patterns above with `player/test/check_catalog.py` before it runs any payload.
+That is a tripwire, not a review.
 
 **If you review PRs:** read the payload before you run `headless_replay.js`, and prefer a
 container or throwaway VM. `runScripts: 'dangerously'` means exactly what it says.

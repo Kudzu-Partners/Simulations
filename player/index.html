@@ -3,6 +3,9 @@
 
 <head>
   <meta charset="UTF-8">
+  <!-- The sim frames are srcdoc documents, which frame-src doesn't cover, so 'none' leaves them
+       working and stops a sim from navigating its own frame to another site. -->
+  <meta http-equiv="Content-Security-Policy" content="frame-src 'none'">
   <script>
     /* Language init, before paint: ?lang= wins, then the shared "eureka-lang"
      preference (same key the landing page and the interactive cases use), then

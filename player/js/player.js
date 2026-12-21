@@ -816,6 +816,19 @@
     renderPreviewFrame();
   }
 
+  /* First thing in the <head> of every sim document, ahead of anything the sim wrote.
+     The sandbox attribute alone does not stop a frame from using the network; this does:
+     inline script and style run, data:/blob: images show, nothing else loads or connects.
+     It can't stop the frame from navigating itself away: index.html's frame-src does that.
+     No browser policy covers WebRTC, so its constructor is taken away before the sim runs
+     (what that leaves open is in SECURITY.md). test/sandbox_test.js checks all of it in
+     real browsers. */
+  var FRAME_LOCK = '<meta http-equiv="Content-Security-Policy" content="' +
+    "default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; " +
+    "font-src data:; base-uri 'none'; form-action 'none'" + '">' +
+    "<script>['RTCPeerConnection','webkitRTCPeerConnection'].forEach(function(n){" +
+    "if(n in window)Object.defineProperty(window,n,{value:undefined,writable:false,configurable:false});});<\/script>";
+
   /* The preview runs the sim itself, so it opens in the page language with its
      opening numbers filled in, but read-only: PREVIEW_GUARD swallows every click,
      key and focus before the sim sees it (the wheel still scrolls) and pins the
@@ -835,7 +848,7 @@
     var d = current.data;
     $('previewLive').srcdoc = shimSrc
       ? simDoc(d, simStartLang(), PREVIEW_STYLE, PREVIEW_GUARD)
-      : '<!DOCTYPE html><html><head><meta charset="UTF-8">' +
+      : '<!DOCTYPE html><html><head><meta charset="UTF-8">' + FRAME_LOCK +
         '<meta name="viewport" content="width=device-width,initial-scale=1">' + PREVIEW_STYLE +
         '<style>' + escScript(d.css || '') + '<\/style><\/head>' +
         '<body>' + previewView(d.view || '') + '<\/body><\/html>';
@@ -1162,7 +1175,7 @@
   /* One runnable document for both the Play frame and the live preview;
      the preview adds its own style and the read-only guard script. */
   function simDoc(d, startLang, extraHead, extraBody) {
-    return '<!DOCTYPE html><html lang="' + esc(startLang) + '"><head><meta charset="UTF-8">' +
+    return '<!DOCTYPE html><html lang="' + esc(startLang) + '"><head><meta charset="UTF-8">' + FRAME_LOCK +
       '<meta name="viewport" content="width=device-width, initial-scale=1">' +
       '<style>html{-webkit-text-size-adjust:100%}body{margin:0}</style>' + (extraHead || '') +
       '<style>' + escScript(d.css || '') + '</style></head><body>' +
