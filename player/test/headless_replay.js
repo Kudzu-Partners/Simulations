@@ -144,12 +144,15 @@ async function runSim(file, lang) {
   let stuck = 0;
   for (let guard = 0; guard < maxP * 3 + 6; guard++) {
     const sim$ = window.mySimulation;
-    if (sim$.state.currentPeriod > maxP) break;
+    // the last round does not move the counter past maxP (Express engine): the run is over when
+    // the runtime says so
+    if (sim$._finished || sim$.state.currentPeriod > maxP) break;
     const before = sim$.state.currentPeriod;
     const b = btn();
     if (!b) break;
     b.click();
     await sleep(5);
+    if (window.mySimulation._finished) break;
     if (window.mySimulation.state.currentPeriod === before) {
       stuck++;
       if (stuck === 1) nudgeInputs();
@@ -171,7 +174,11 @@ async function runSim(file, lang) {
 
   // exercise undo once if we played anything (regression guard for re-entrancy bugs)
   if (periods > 0 && st.currentPeriod <= maxP + 1) {
-    try { window.mySimulation.undo(); window.mySimulation.submitPeriod(); } catch (e) { errors.push('undo/resubmit: ' + e.message); }
+    try {
+      window.mySimulation.undo();
+      await window.mySimulation.submitPeriod(); // async, as in the engine
+      await sleep(5);
+    } catch (e) { errors.push('undo/resubmit: ' + e.message); }
   }
 
   dom.window.close();

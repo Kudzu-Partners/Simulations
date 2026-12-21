@@ -90,6 +90,17 @@ The view must include a `#nextPeriodBtn` (submit round) and conventionally `#und
 
 The **USF runtime shim** (`js/usf-shim.js`) implements this contract: i18n with live language switching, data bindings, the round loop with undo, Chart.js charts, the history table, hints, notifications, and an end-of-game summary. `js/player.js` fetches it as text and inlines it into each sim's iframe — it never runs in the host page itself. Sims run inside a sandboxed iframe (`sandbox="allow-scripts"`, opaque origin) and talk to the player chrome only via `postMessage` — a community-contributed JSON can't touch your page, storage, or network.
 
+The shim follows the Express engine in Archimedes (`usf-engine.js`, `usf-adapter.js`, `usf-infrastructure.js`, `vc_i18n.js`; December 2026), which can't run here as it is: it saves through the server or `localStorage`, and the sandbox has neither. What it carries over:
+- the base adapter's defaults, among them the written closing for a sim that has none (tier, rounds played, message, key takeaways, in the sim's language);
+- `window.vcI18n`, the event bus and its events (`framework:initialized`, `period:submitted`, `period:undone`, `language:changed`, `simulation:complete`);
+- `isRunComplete()`;
+- the last round not counted past `maxPeriods`;
+- the history table with its round column;
+- the inputs locked at the end;
+- the platform's labels in every language the catalog ships.
+
+Where it differs, the reason is in the header of the file: nothing is saved, undo is always on, and a round whose model fails is not recorded.
+
 ## Player features
 
 Catalog search (case- and accent-insensitive) and filters — **discipline**, **sector**, **theme**, **program**, **class time**, difficulty, rounds and **language** — cover thumbnails, random pick, round progress, on-demand hints from the sim's own coach logic, restart, fullscreen, and **session export** (downloads your decisions, per-round results, and final summary as JSON — handy for classroom debriefs).
