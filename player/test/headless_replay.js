@@ -23,7 +23,7 @@
  * --force overrides validateDecisions() so a round always advances. It tests
  * the end of the game (summary, score), not whether default inputs are valid.
  *
- * Requires: npm install jsdom
+ * Requires: npm ci
  */
 const { JSDOM, VirtualConsole } = require('jsdom');
 const fs = require('fs');

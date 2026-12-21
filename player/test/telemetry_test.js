@@ -9,7 +9,7 @@
  * Nothing leaves the machine: Umami's script is never fetched (a stub stands
  * in for window.umami) and every Supabase call is answered by the test.
  *
- * Usage:   node telemetry_test.js          Requires: npm install jsdom
+ * Usage:   node telemetry_test.js          Requires: npm ci
  */
 const { JSDOM, VirtualConsole } = require('jsdom');
 const assert = require('assert');

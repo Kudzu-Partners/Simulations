@@ -1,0 +1,94 @@
+# The automated part of the quality gate in CONTRIBUTING.md. A person still reads the payload
+# and plays the sim.
+#
+# The replay runs a pull request's code in Node, so: read-only token, no secrets, the
+# `pull_request` trigger (never pull_request_target), and nothing runs before the static check.
+name: Quality gate
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name }}-${{ github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    working-directory: player/test
+
+jobs:
+  catalog:
+    name: Format, banned code, generated files
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - run: python3 check_catalog.py
+
+  replay:
+    name: Replay every sim, every language
+    needs: catalog
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: player/test/package-lock.json
+      - run: npm ci --ignore-scripts
+      # 50 sims per process, one process per core; any failure fails the step
+      - name: Replay with default inputs
+        run: ls ../../jsons | xargs -P "$(nproc)" -n 50 node headless_replay.js --lang all
+      - name: Replay to the end (forced inputs, score required)
+        run: ls ../../jsons | xargs -P "$(nproc)" -n 50 node headless_replay.js --force --require-score --lang all
+
+  player:
+    name: Analytics, score comparison, database
+    needs: catalog
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: player/test/package-lock.json
+      - run: npm ci --ignore-scripts
+      - run: node telemetry_test.js
+      - run: node seed_test.js
+
+  sandbox:
+    name: Sandbox (${{ matrix.browser }})
+    needs: catalog
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        browser: [chromium, firefox, webkit]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 24
+          cache: npm
+          cache-dependency-path: player/test/package-lock.json
+      - run: npm ci --ignore-scripts
+      - run: npx playwright install --with-deps ${{ matrix.browser }}
+      - run: node sandbox_test.js ${{ matrix.browser }}

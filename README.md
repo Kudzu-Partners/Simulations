@@ -40,7 +40,7 @@ player/    the standalone player: catalog browser + open USF runtime + headless 
 jsons/     the simulations — one JSON per simulation
 svgs/      cover illustrations
 cases/     case studies, {externalid}.md (original) + {externalid}.{lang}.md (translations) — all rights reserved, see LICENSE.md
-supabase/  backend for the opt-in score comparison: one migration, one seed
+supabase/  backend for the opt-in score comparison: migrations and one seed
 ```
 
 This catalog is seeded progressively as simulations pass our quality-review lifecycle; the full Express library holds 2,000+ simulations across business, finance, education, sustainability, hospitality, and tourism. Watch or star the repo to follow new drops.
@@ -53,12 +53,14 @@ Round-trip smoke test for any sim, in one language or in every language it ships
 
 ```bash
 cd player/test
-npm install jsdom
+npm ci
 node headless_replay.js 015
 node headless_replay.js --lang all 015
 node telemetry_test.js                               # analytics + opt-in comparison card
 node headless_replay.js --force --require-score --all  # every sim reports a comparable score
 ```
+
+These run on every push and pull request, with a static check of the catalog and a sandbox test in Chromium, Firefox and WebKit: see [the quality gate](CONTRIBUTING.md#the-quality-gate-what-your-pr-must-pass).
 
 ## Privacy
 

@@ -41,8 +41,11 @@ player/
   build_sitemap.py     regenerates ../sitemap.xml from manifest.json (one URL per sim and language)
   vendor/chart.umd.min.js   Chart.js 4.4.0 (MIT), inlined into each sim for charts
   vendor/marked.min.js      marked 9.1.6 (MIT), renders the case studies in the host page
+  test/check_catalog.py     static check: JSON format, banned code, generated files up to date
   test/headless_replay.js   jsdom smoke test that auto-plays sims round by round
   test/telemetry_test.js    jsdom test of the analytics events and the opt-in comparison card
+  test/seed_test.js         runs the Supabase migrations and seed in an in-memory Postgres
+  test/sandbox_test.js      real-browser test that a hostile sim can't reach the network
 jsons/                 the simulation catalog — one JSON per simulation
 svgs/                  optional cover illustrations, matched by external id
 cases/                 optional case studies, {externalid}.md — all rights reserved
@@ -88,7 +91,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 The view must include a `#nextPeriodBtn` (submit round) and conventionally `#undoBtn`, `#currentDay`, `#maxPeriods`, and `#usfHistoryTable`. Translations use `data-i18n` / `data-i18n-placeholder` attributes.
 
-The **USF runtime shim** (`js/usf-shim.js`) implements this contract: i18n with live language switching, data bindings, the round loop with undo, Chart.js charts, the history table, hints, notifications, and an end-of-game summary. `js/player.js` fetches it as text and inlines it into each sim's iframe — it never runs in the host page itself. Sims run inside a sandboxed iframe (`sandbox="allow-scripts"`, opaque origin) and talk to the player chrome only via `postMessage` — a community-contributed JSON can't touch your page, storage, or network.
+The **USF runtime shim** (`js/usf-shim.js`) implements this contract: i18n with live language switching, data bindings, the round loop with undo, Chart.js charts, the history table, hints, notifications, and an end-of-game summary. `js/player.js` fetches it as text and inlines it into each sim's iframe — it never runs in the host page itself. Sims run inside a sandboxed iframe (`sandbox="allow-scripts"`, opaque origin) behind a Content Security Policy that blocks every load and connection, and talk to the player chrome only via `postMessage` — a community-contributed JSON can't touch your page or storage, and can't use the network (one known gap, WebRTC, is described in [`SECURITY.md`](../SECURITY.md#what-the-sandbox-guarantees)). It also means a sim can't use a remote image, font or script: everything has to be inside its JSON.
 
 The shim follows the Express engine in Archimedes (`usf-engine.js`, `usf-adapter.js`, `usf-infrastructure.js`, `vc_i18n.js`; December 2026), which can't run here as it is: it saves through the server or `localStorage`, and the sandbox has neither. What it carries over:
 - the base adapter's defaults, among them the written closing for a sim that has none (tier, rounds played, message, key takeaways, in the sim's language);
@@ -195,7 +198,7 @@ and class codes: [`../supabase/README.md`](../supabase/README.md).
 the summary, `domainState.performance`, or the last round's results. A sim with none gets no comparison card.
 `headless_replay.js` prints `score=` for each completed run and `NO-SCORE` when a finished sim has none.
 
-**Tests.** From `player/test` (after `npm install jsdom`):
+**Tests.** From `player/test` (after `npm ci`):
 
 ```bash
 node telemetry_test.js
@@ -217,8 +220,9 @@ node headless_replay.js --force --require-score --all
 1. Drop the new `{externalid}.json` into `jsons/` (and its case, if it has one, as `cases/{externalid}.md`).
 2. Regenerate the catalog: `cd player && python build_manifest.py` — it reports any sim that ships fewer than two languages.
 3. Regenerate the sitemap: `python build_sitemap.py` (still in `player/`, after the manifest) — see [Search engines](#search-engines).
-4. Refresh the benchmark allowlist: `python supabase/gen_seed.py`, then apply `supabase/seed.sql` (see [`../supabase/README.md`](../supabase/README.md)).
-5. Smoke-test: `cd player/test && npm install jsdom && node headless_replay.js <id>` — it plays every round headlessly and reports runtime errors. Add `--lang es` for one language, or `--lang all` to replay each sim once per language it ships.
+4. Refresh the benchmark allowlist, from the repository root: `python supabase/gen_seed.py`, then apply `supabase/seed.sql` (see [`../supabase/README.md`](../supabase/README.md)).
+5. Smoke-test: `cd player/test && npm ci && node headless_replay.js <id>` — it plays every round headlessly and reports runtime errors. Add `--lang es` for one language, or `--lang all` to replay each sim once per language it ships.
+6. `python player/test/check_catalog.py` and `node player/test/seed_test.js` say whether steps 2 to 4 were done. CI runs both, with the full replay, on every push and pull request (`.github/workflows/quality-gate.yml`).
 
 ## Collections
 

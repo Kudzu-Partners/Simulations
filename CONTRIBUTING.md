@@ -12,14 +12,18 @@ Thanks for wanting to improve the catalog. Every contribution — a bug report, 
 
 ## The quality gate (what your PR must pass)
 
-Every PR — ours included — must clear all four before merge, **in this order**:
+Every PR — ours included — must clear all four before merge, **in this order**. [CI](.github/workflows/quality-gate.yml) runs 1, 3 and the pattern part of 2 on every push and pull request; reading the payload and playing the sim stay with a person.
 
-1. **Format validation.** The JSON parses, carries the required metadata (`externalid`, `name`, `description`, `category`, `level`, `max_periods`) and the three payloads (`view`, `css`, `js`).
-2. **Security review — read the payload before you run it.** A simulation's `js`, `view`, and `css` are executable code. Simulations are self-contained by design, so a payload is rejected if it makes network calls of any kind (`fetch`, `XMLHttpRequest`, `WebSocket`, `EventSource`, `navigator.sendBeacon`, remote `src` attributes, CSS `@import`, webfont URLs), uses `eval` / `new Function`, touches storage or cookies, reaches for `parent`/`top` outside the documented `postMessage` contract, shows credential- or payment-shaped UI, or arrives obfuscated or minified. Full threat model in [`SECURITY.md`](SECURITY.md).
+1. **Format validation.** The JSON parses, carries the required metadata (`externalid`, `name`, `description`, `category`, `level`, `max_periods`) and the three payloads (`view`, `css`, `js`), in `en` and `es`. The generated files must be up to date too:
+   ```bash
+   python player/test/check_catalog.py <externalid>   # format and banned code, one sim
+   python player/test/check_catalog.py                # everything, plus manifest.json and sitemap.xml
+   ```
+2. **Security review — read the payload before you run it.** A simulation's `js`, `view`, and `css` are executable code. Simulations are self-contained by design, so a payload is rejected if it makes network calls of any kind (`fetch`, `XMLHttpRequest`, `WebSocket`, `EventSource`, `navigator.sendBeacon`, remote `src` attributes, CSS `@import`, webfont URLs), uses `eval` / `new Function`, touches storage or cookies, reaches for `parent`/`top` outside the documented `postMessage` contract, shows credential- or payment-shaped UI, or arrives obfuscated or minified. `check_catalog.py` rejects the patterns it knows; passing it is not a review, because code can be written to slip past a pattern. Full threat model in [`SECURITY.md`](SECURITY.md).
 3. **Headless replay.** A full round-trip run in both languages with zero JS errors:
    ```bash
    cd player/test
-   npm install jsdom
+   npm ci
    node headless_replay.js <externalid>
    ```
    ⚠️ The replay harness executes the sim's `js` with jsdom's `runScripts: 'dangerously'` — in Node, outside the browser sandbox, with filesystem and network access. That's why step 2 comes first. Reviewers: prefer a container or throwaway VM for unfamiliar contributions.

@@ -1,7 +1,7 @@
 # Benchmark backend (Supabase)
 
 The player's opt-in **Compare your run** card stores a finished run and gets back how it compares. This folder is the
-whole backend: one migration, one seed, no server code. What is collected and why is in [`privacy.html`](../privacy.html).
+whole backend: the migrations, one seed, no server code. What is collected and why is in [`privacy.html`](../privacy.html).
 
 ## Security model
 
@@ -24,9 +24,9 @@ Edge Function with a captcha.
 
 ## Set up
 
-1. In the Supabase dashboard, open **SQL Editor** and run
-   [`migrations/20261015000000_benchmarks.sql`](migrations/20261015000000_benchmarks.sql), then
-   [`seed.sql`](seed.sql). With the Supabase CLI, `supabase db push` does both.
+1. In the Supabase dashboard, open **SQL Editor** and run each file in [`migrations/`](migrations/) in name order, then
+   [`seed.sql`](seed.sql). With the Supabase CLI, `supabase db push --include-seed` does both. On a project that is
+   already set up, run only the migrations it doesn't have yet, then `seed.sql` again (it adds what is missing).
 2. Put the project URL and publishable key in [`player/js/config.js`](../player/js/config.js) (`supabaseUrl`,
    `supabaseAnonKey`).
 3. Schedule the 12-month retention promised in the privacy page. Enable the `pg_cron` extension
@@ -58,4 +58,5 @@ select sim_id, count(*), round(avg(score)::numeric, 1) from public.runs group by
 ```
 
 When `build_manifest.py` adds simulations, run `python supabase/gen_seed.py` and apply the new `seed.sql`. Until you
-do, runs of the new sims are rejected and the card says the service is unavailable.
+do, runs of the new sims are rejected and the card says the service is unavailable. `node player/test/seed_test.js`
+(CI runs it too) fails when `seed.sql` is behind the manifest or a migration rejects an id.
