@@ -5,7 +5,7 @@
  *
  * Everything here is public by design: an Umami website id and a Supabase
  * publishable ("anon") key identify a project, they don't grant access to its data (the
- * database only exposes the submit_run function; see the migration).
+ * database only exposes the submit_run and keepalive functions; see the migrations).
  *
  * Leave a value empty to switch that layer off. Both layers also stay off on
  * any host not listed in `hosts`, so forks, mirrors, and local runs never
