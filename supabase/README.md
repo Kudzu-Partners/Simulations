@@ -6,7 +6,8 @@ whole backend: the migrations, one seed, no server code. What is collected and w
 ## Security model
 
 The browser holds only the project's publishable (anon) key, which is public by design — it's in
-[`player/js/config.js`](../player/js/config.js). With it, a client can do exactly one thing: call `submit_run()`.
+[`player/js/config.js`](../player/js/config.js). With it, a client can do two things: call
+`submit_run()`, and call `keepalive()`, which only returns how many simulations are in the public catalog.
 
 - Every table has row-level security on, no policies, and all privileges revoked from `anon` and `authenticated`. Nothing
   can be read, listed, updated, or deleted through the API.
@@ -42,6 +43,14 @@ Edge Function with a captcha.
    curl "$SUPABASE_URL/rest/v1/runs?select=*" -H "apikey: $SUPABASE_KEY"
    curl "$SUPABASE_URL/rest/v1/rpc/create_cohort" -H "apikey: $SUPABASE_KEY" -H "Content-Type: application/json" -d '{"p_label":"x"}'
    ```
+
+## Keeping a Free-plan project awake
+
+Supabase pauses Free-plan projects that get too little database traffic over 7 days, and the card stops working until
+someone resumes the project from the dashboard. [`keepalive.yml`](../.github/workflows/keepalive.yml) calls
+`keepalive()` three times a day to prevent that. If the job fails, check whether the project is paused. GitHub turns
+scheduled jobs off after 60 days without activity in the repo; turn it back on from the **Actions** tab. Paid projects
+are never paused, so the job can go if the project moves to Pro.
 
 ## Day to day
 
