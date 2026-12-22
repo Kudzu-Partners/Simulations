@@ -1,0 +1,28 @@
+# Supabase pauses Free-plan projects that get too little database traffic over
+# 7 days, which switches off the "Compare your run" card. This makes one small
+# read three times a day. It stores nothing. If it goes red, check the project.
+# The URL and key are the public ones from player/js/config.js.
+name: Supabase keepalive
+
+on:
+  schedule:
+    - cron: '23 5,13,21 * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  ping:
+    if: github.repository == 'Kudzu-Partners/Simulations'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Read the catalogue count
+        env:
+          SUPABASE_URL: https://oyxgsfoidhhrhsgcvemf.supabase.co
+          SUPABASE_KEY: sb_publishable_mBtSYCE7XRtUz15cAY3FTQ__brT-K2-
+        run: |
+          n=$(curl -sS --fail --retry 4 --retry-delay 15 --max-time 30 \
+            "$SUPABASE_URL/rest/v1/rpc/keepalive" -H "apikey: $SUPABASE_KEY")
+          echo "known sims: $n"
+          [[ "$n" =~ ^[1-9][0-9]*$ ]]
